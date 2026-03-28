@@ -1,0 +1,49 @@
+.footer{
+                position: fixed;
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                background-color: black;
+                color: white;
+                text-align: center;
+            }
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.topnav{
+    float: 0;
+    overflow: hidden;
+    background-color:#333
+}
+.topnav a{
+    float: left;
+    color: whitesmoke;
+    padding: 14px 16px;
+}
+.topnav a:hover{
+    background-color:red;
+    color:black;
+}
+.topnav a:active{
+    background-color: red;
+    color:black;
+}
+.button{
+    float: 45;
+    overflow: hidden;
+    background-color:bisque
+}
+.button a{
+    float: right;
+    color:blueviolet;
+    padding: 20px 30px
+}
+.button a:hover{
+    background-color: aqua;
+    color:aquamarine;
+}
+.button a:active{
+    background-color: aqua;
+    color:aquamarine
+}
